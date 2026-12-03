@@ -1,5 +1,7 @@
 # AI Agent Operations ― 複数AIの運用設計
 
+![Multiple AI. One Context.](assets/announce-banner.jpg)
+
 複数のAIサービス・エージェントを併用する環境で、コンテキストの分断を防ぎ、運用を標準化するための設計集です。
 個別のツール依存ではなく、サービスを横断して適用できる原則と形式を扱います。
 
