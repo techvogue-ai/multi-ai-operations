@@ -28,6 +28,10 @@
   - 派生箇所には出典とライセンス表記を明記しています
 - 本リポジトリのライセンスは [LICENSE](LICENSE) を参照してください
 
+## 関連リポジトリ
+
+- [muse-skills](https://github.com/techvogue-ai/muse-skills) ― Museで実際に使っているスキル集（索引＋オリジナルスキル）
+
 ## 著者
 
 BabyBitch／携帯トリセツアカデミー
