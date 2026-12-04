@@ -38,4 +38,5 @@
 ## 著者
 
 携帯トリセツアカデミー
+- サイト: https://keitai.netlify.app/
 - X: @keitaiAca2026
